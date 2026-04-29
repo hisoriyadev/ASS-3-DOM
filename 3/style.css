@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(214, 207, 207);
+}
+.boxes{
+    display: flex;
+    
+    justify-content: center;
+    gap: 10px;
+    margin: 200px 0;
+}
+.box{
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    width: 100px;
+    height: 100px;
+}
+.form{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+.btn{
+    padding: 5px;
+    background-color: rgb(190, 187, 187);
+}
